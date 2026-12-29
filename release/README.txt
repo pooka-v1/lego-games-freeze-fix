@@ -32,11 +32,14 @@ Never copy it into C:\Windows.
   LEGO Marvel's Avengers
   LEGO Star Wars: The Force Awakens
   LEGO Worlds
+  LEGO City Undercover
   The LEGO NINJAGO Movie Video Game
   LEGO Marvel Super Heroes 2
   LEGO The Incredibles
   LEGO DC Super-Villains
   The LEGO Movie 2 Videogame
+  LEGO Harry Potter Collection (two copies: one in the "Years 1-4" folder and
+    one in "Years 5-7")
 
 Tested on Steam, GOG and Epic. More details, other games and help: see the
 web page above.
@@ -83,11 +86,14 @@ No la copies nunca en C:\Windows.
   LEGO Marvel's Avengers
   LEGO Star Wars: The Force Awakens
   LEGO Worlds
+  LEGO City Undercover
   The LEGO NINJAGO Movie Video Game
   LEGO Marvel Super Heroes 2
   LEGO The Incredibles
   LEGO DC Super-Villains
   The LEGO Movie 2 Videogame
+  LEGO Harry Potter Collection (dos copias: una en la carpeta "Years 1-4" y
+    otra en "Years 5-7")
 
 Probado en Steam, GOG y Epic. Mas detalles, otros juegos y ayuda: en la pagina
 web del principio (en espanol: README.es.md).

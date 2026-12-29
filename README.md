@@ -48,11 +48,16 @@ one each game needs.
 | LEGO Marvel's Avengers | 2016 | ✓ | ✓ | 64 | – | – |
 | LEGO Star Wars: The Force Awakens | 2016 | ✓ | ✓ | 64 | – | – |
 | LEGO Worlds | 2017 | ✓ | ✓ | 64 | – | – |
+| LEGO City Undercover | 2017 | | ✓ | 64 | – | – |
 | The LEGO NINJAGO Movie Video Game | 2017 | ✓ | ✓ | 64 | – | – |
 | LEGO Marvel Super Heroes 2 | 2017 | ✓ | ✓ | 64 | – | – |
 | LEGO The Incredibles | 2018 | ✓ | ✓ | 64 | – | – |
 | LEGO DC Super-Villains | 2018 | | ✓ | 64 | – | – |
 | The LEGO Movie 2 Videogame | 2019 | | ✓ | 64 | – | – |
+| LEGO Harry Potter Collection | 2024 | | ✓ | 64 | – | – |
+
+**LEGO Harry Potter Collection** is two separate games: put one copy of the DLL in `Years 1-4` (next to
+`harry1.exe`) and another in `Years 5-7` (next to `harry2.exe`).
 
 A game with only one `.exe` always needs that DLL, whatever the store. A game with both may run either one,
 so do not guess from the file names (the 64-bit one is often `..._DX11.exe`): use the store column. A DLL with
@@ -67,8 +72,8 @@ the game after starting it, it is probably running the other `.exe`: use the oth
 
 ### Not tested
 
-LEGO Star Wars: The Video Game (2005), LEGO Star Wars II: The Original Trilogy (2006), LEGO City Undercover,
-LEGO Harry Potter Collection, LEGO Batman: Legacy of the Dark Knight.
+LEGO Star Wars: The Video Game (2005), LEGO Star Wars II: The Original Trilogy (2006), LEGO Batman: Legacy of
+the Dark Knight.
 
 If you try one of these, please [open an issue](https://github.com/pooka-v1/lego-games-freeze-fix/issues)
 and tell how it went, with the `dinput8-proxy.log` file (see "Is it working?").
